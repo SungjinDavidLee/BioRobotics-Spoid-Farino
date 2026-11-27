@@ -1,0 +1,10 @@
+stage,name,vla_pass,formula_pass,n
+S2,approach dropper,50,50,50
+S3,pre-grasp align,50,50,50
+S4,insert fingers / contact,50,50,50
+S5,close / stable grasp,50,50,50
+S6,pull out,50,50,50
+S7,aspirate in beaker,48,50,50
+S8,transfer to red well,48,50,50
+S9,align / dispense (as recorded),35,49,50
+S10,re-insert into stand (as recorded),11,22,50

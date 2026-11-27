@@ -1,0 +1,11 @@
+run_order,layout,red_well,order_left_to_right,vla_success,vla_trials,formula_success,formula_trials,note
+1,T01,B1,PSB,0,5,2,5,
+2,T02,A4,SBP,0,5,4,5,
+3,T03,A1,PSB,3,5,2,5,
+4,T04,C1,PSB,2,5,1,5,
+5,T07,D5,SBP,1,5,1,5,
+6,T09,D1,SPB,1,5,1,5,
+7,T08,C4,PSB,1,5,5,5,
+8,T10,C3,PSB,0,5,2,5,
+9,T11,D6,PBS,2,5,2,5,replaces T05 (plate occluded in third-person view)
+10,T12,C2,PSB,1,5,2,5,replaces T06 (plate occluded in third-person view)

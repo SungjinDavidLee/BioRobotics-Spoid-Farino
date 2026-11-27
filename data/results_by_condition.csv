@@ -1,0 +1,3 @@
+condition,trials,invalid,success,water_in_red_well,neighbor_well,wall_or_plate,off_plate,no_drop
+VLA-only,50,0,11,12,11,23,2,2
+VLA+formula,50,0,22,22,3,23,2,0

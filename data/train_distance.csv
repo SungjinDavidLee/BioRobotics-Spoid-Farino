@@ -1,0 +1,11 @@
+layout,stand_mm,stand_deg_diff,beaker_mm,red_well_mm,red_within_20mm,plate_mm,plate_deg_diff,beaker_to_red_mm,red_to_stand_mm
+T01,11,17,15,22,0,8,2,5,14
+T02,8,7,10,22,0,13,5,9,39
+T03,12,23,9,19,1,9,9,19,44
+T04,15,14,17,8,3,3,23,19,31
+T07,12,4,18,15,1,13,1,16,71
+T09,8,32,14,3,3,8,11,14,14
+T08,30,32,10,6,3,8,6,41,20
+T10,15,13,9,16,1,11,2,11,18
+reference_median,11,,10,16,,11,,17,15
+reference_p90,20,,20,26,,18,,31,39

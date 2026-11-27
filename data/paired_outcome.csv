@@ -1,0 +1,5 @@
+outcome,pairs
+both_success,3
+vla_only_success,8
+formula_only_success,19
+both_fail,20
